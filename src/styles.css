@@ -1,0 +1,46 @@
+.messages {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 1rem;
+  background: #18141f;
+  border-radius: 1rem;
+}
+
+.message {
+  max-width: 85%;
+  margin: 0;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
+  color: white;
+  overflow-wrap: anywhere;
+  max-height: 50vh;
+  overflow-y: auto;
+}
+
+.message--user {
+  align-self: flex-end;
+  background: #6d28a9;
+}
+
+.message--jade {
+  align-self: flex-start;
+  background: #372c43;
+}
+
+.chat-form {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.chat-form input,
+.chat-form button {
+  min-height: 44px;
+  padding: 0.5rem;
+  font: inherit;
+}
+
+.chat-form input {
+  min-width: 0;
+}

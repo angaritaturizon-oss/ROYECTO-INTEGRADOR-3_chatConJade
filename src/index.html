@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Chat con Jade</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./app.js" defer></script>
+    <script src="./app.js" defer></script>
+    <script src="./chat.js" defer></script>
+  </head>
+  <body>
+<main>
+  <section id="home">
+    <h1>Conoce a Jade West</h1>
+    <p>
+      Jade West estudia en Hollywood Arts, donde canta y actúa.
+      Tiene un estilo gótico, un humor mordaz y pocas ganas de
+      fingir que le gustó tu actuación.
+    </p>
+    <p><strong>Jade:</strong> «¿Vas a decir algo o esto es una audición de mimo?»</p>
+    <a href="/chat">Empezar a chatear</a>
+  </section>
+
+  <section id="chat" >
+  <h1>Chat con Jade</h1>
+
+  <div class="messages" role="log" aria-label="Conversación">
+  <p class="message message--jade">
+    <strong>Jade:</strong> Bueno, ya estás aquí. ¿De qué quieres hablar?
+  </p>
+</div>
+
+<p id="chat-status" role="status"></p>
+
+  <form class="chat-form">
+    <label for="message-input">Tu mensaje</label>
+    <input
+      id="message-input"
+      name="message"
+      type="text"
+      placeholder="Escribe a Jade…"
+      required
+    >
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+  <section id="about" hidden>
+    <h1>Acerca del proyecto</h1>
+    <p>
+      Chat con Jade es un proyecto educativo inspirado en Jade West,
+      personaje de la serie <cite>Victorious</cite>.
+    </p>
+  </section>
+</main>
+<header>
+  <nav aria-label="Navegación principal">
+    <a href="/home">Inicio</a>
+    <a href="/chat">Chat</a>
+    <a href="/about">Acerca de</a>
+  </nav>
+</header>
+  </body>
+</html>
