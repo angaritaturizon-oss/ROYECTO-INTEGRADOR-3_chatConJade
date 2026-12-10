@@ -34,9 +34,20 @@ Jade mantuvo un tono directo y sarcástico y retomó detalles de mensajes anteri
 En una prueba anterior, dos respuestas tardaron entre 22 y 30 segundos.
 Queda por medir si el ajuste del nivel de razonamiento reduce ese tiempo.
 
-##Uso de IA
+## Uso de IA
 
 Usé ChatGPT para redactar el borrador del system prompt y proponer preguntas
 de prueba. Al conversar con Jade en la app, comprobé que retomaba mensajes
 anteriores y observé que los asteriscos de Markdown aparecían en las
 burbujas. Por eso decidí pedir respuestas en texto plano.
+
+### Optimización del tiempo de respuesta
+
+Le pedí a ChatGPT ayuda para reducir el tiempo de respuesta del chat. En mis
+primeras pruebas, dos respuestas tardaron entre 22 y 30 segundos. Con su ayuda,
+probé reducir el nivel de razonamiento de Gemini 3.8 Flash, pero el chat seguía
+tardando más de 15 segundos.
+
+A partir de esa prueba, decidí evaluar Gemini 3.5 Flash-Lite con las mismas
+preguntas para comparar la velocidad y comprobar si conserva el tono de Jade. Después del cambio, observé que Jade respondía más rápido que con
+Gemini 3.8 Flash. Por eso decidí conservar Flash-Lite para el proyecto.
