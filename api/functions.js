@@ -57,7 +57,7 @@ export default {
     try {
       const ai = new GoogleGenAI({ apiKey });
       const result = await ai.models.generateContent({
-        model: "gemini-flash-latest",
+        model: "gemini-3.8-flash",
         contents,
         config: { systemInstruction: systemPrompt },
       });
