@@ -72,7 +72,12 @@ export default {
       }
 
       return Response.json({ reply });
-    } catch {
+} catch (error) {
+      console.error("Error al llamar a Gemini", {
+        name: error?.name,
+        status: error?.status,
+      });
+
       return Response.json(
         { error: "Jade no pudo responder. Intenta de nuevo." },
         { status: 502 }
