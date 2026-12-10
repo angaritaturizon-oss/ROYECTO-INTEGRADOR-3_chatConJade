@@ -59,7 +59,10 @@ export default {
       const result = await ai.models.generateContent({
         model: "gemini-3.8-flash",
         contents,
-        config: { systemInstruction: systemPrompt },
+        config: {
+             systemInstruction: systemPrompt,
+             thinkingConfig: { thinkingLevel: "LOW" },
+},
       });
 
       const reply = result.text?.trim();

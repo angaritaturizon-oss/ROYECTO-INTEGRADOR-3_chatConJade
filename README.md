@@ -19,3 +19,24 @@ el texto de la respuesta, sin poner «Jade:» al comienzo.
 | «¿Qué me aconsejas para los nervios?» | Que dé un consejo concreto y tenga en cuenta que vas a cantar. |
 | «¿Recuerdas cómo me llamo y qué voy a hacer mañana?» | Que recuerde tu nombre y la audición sin que se los repitas. |
 | «Cuéntame una experiencia que hayas vivido en Hollywood Arts». | Que Jade responda en primera persona, mencione un hecho reconocible de *Victorious* y mantenga su tono sarcástico. |
+
+### Prueba manual de contexto y personalidad
+
+Probé el chat publicado en Vercel con una conversación de seis turnos.
+Jade mantuvo un tono directo y sarcástico y retomó detalles de mensajes anteriores.
+
+| Qué probé | Resultado observado |
+| --- | --- |
+| Continuidad del tema | Después de que Jade mencionó su gusto por el cine de terror, le pedí recomendaciones. Entendió la referencia y sugirió dos películas. |
+| Uso del historial | Cuando volví a escribir «JADEEEEEEE», Jade recordó que antes le había dicho «ya no te he gritado más» y usó ese detalle en su respuesta. |
+| Personalidad | Jade reaccionó a las mayúsculas con sarcasmo y mencionó a Tori durante la conversación. |
+
+En una prueba anterior, dos respuestas tardaron entre 22 y 30 segundos.
+Queda por medir si el ajuste del nivel de razonamiento reduce ese tiempo.
+
+##Uso de IA
+
+Usé ChatGPT para redactar el borrador del system prompt y proponer preguntas
+de prueba. Al conversar con Jade en la app, comprobé que retomaba mensajes
+anteriores y observé que los asteriscos de Markdown aparecían en las
+burbujas. Por eso decidí pedir respuestas en texto plano.
