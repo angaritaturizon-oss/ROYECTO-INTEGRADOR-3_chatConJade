@@ -51,3 +51,23 @@ tardando más de 15 segundos.
 A partir de esa prueba, decidí evaluar Gemini 3.5 Flash-Lite con las mismas
 preguntas para comparar la velocidad y comprobar si conserva el tono de Jade. Después del cambio, observé que Jade respondía más rápido que con
 Gemini 3.8 Flash. Por eso decidí conservar Flash-Lite para el proyecto.
+
+### Pruebas en móvil
+
+Probé el chat en Edge con una pantalla simulada de 375 × 800 px.
+
+| Prueba | Resultado |
+| --- | --- |
+| Diseño del formulario | El campo de texto y el botón Enviar se muestran uno debajo del otro. |
+| Respuesta de Jade | Envié un mensaje y la respuesta apareció en su propia burbuja. |
+| Recuperación sin conexión | Simulé un fallo de conexión, la restablecí y reenvié el mensaje. El chat respondió correctamente. | También probé el chat en un teléfono Android. Confirmé que la conversación se desplaza como un solo panel y baja automáticamente cuando Jade responde.
+
+### Prueba visual
+
+![Pantalla de inicio en escritorio](screenshots/chat-escritorio.png)
+
+![Pantalla de inicio en móvil](screenshots/chat-movil.png)
+
+### Prueba de conversación en móvil
+
+![Conversación con Jade en móvil](screenshots/chat-movil-prueba.png)
